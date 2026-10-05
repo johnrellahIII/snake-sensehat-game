@@ -1,5 +1,4 @@
-John Rellah, Student ID:702769594
-This project was completed individually 
+
 
 - Implemented the full game logic, including movement, food spawning, collision detection, and score handling
 - Developed all rendering functions for the Sense Hat
